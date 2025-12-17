@@ -1,2 +1,5 @@
 ^TimeSignatR\.Rproj$
 ^\.Rproj\.user$
+^\.claude$
+^TimeStampFns\.R\.original$
+^README\.md$
